@@ -22,7 +22,7 @@
   {
     "term": "Bright Line",
     "expansion": "",
-    "definition": "In this corpus, the boundary that artificial intelligence may not cross into safety-critical action. The term is reserved for that autonomy boundary and is not used for the intent boundary between the design-basis threat and the state-actor layer, which is a different distinction discussed in Module 4."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). On this site the term is not used for the intent boundary between the design-basis threat and the state-actor layer, which is a different distinction discussed in Module 4."
   },
   {
     "term": "CDA",
@@ -32,7 +32,7 @@
   {
     "term": "Command Broker",
     "expansion": "",
-    "definition": "The qualified human who authorizes an artificial-intelligence action that crosses the Bright Line, working with the Gate, the mechanism that holds the action until it is authorized and never authorizes itself. Defined as a role, not a mechanism, in FD-BR (*The Broker*). Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Conditionality Check",
@@ -87,7 +87,7 @@
   {
     "term": "Diverse",
     "expansion": "",
-    "definition": "Performs the same function by means that differ in principle, technology, supplier or dependency, so no single cause defeats them all; the defense against common-cause failure. Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Docket",
@@ -107,12 +107,12 @@
   {
     "term": "Facility class",
     "expansion": "",
-    "definition": "A category of facility sharing a consequence profile and a barrier set, for which one design basis can be written. The small modular reactor class is the first facility class in this corpus."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). The small modular reactor class is the first facility class in this body of work."
   },
   {
     "term": "Four characteristics of military action",
     "expansion": "",
-    "definition": "Intentionality, persistence, precision and denial — the properties that distinguish a deliberate adversary from an accident, and the tests a barrier is checked against in the Conditionality Check."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary). On this site they are the tests a barrier is checked against in the Conditionality Check."
   },
   {
     "term": "GDC",
@@ -122,7 +122,7 @@
   {
     "term": "Independent",
     "expansion": "",
-    "definition": "Free of shared dependencies, so the failure of one means cannot cause the failure of another. Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Mechanistic source term",
@@ -147,7 +147,7 @@
   {
     "term": "Redundant",
     "expansion": "",
-    "definition": "More than one means of performing a function. Protects against random failures but not a common cause unless the means are also *Diverse* and *Independent*. Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Residual",
@@ -157,17 +157,17 @@
   {
     "term": "Resilient",
     "expansion": "",
-    "definition": "Holds a defined minimum of a critical function while degraded and restores full function within a defined time; measured over time. Contrast *Robust*. Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Robust",
     "expansion": "",
-    "definition": "Keeps performing a critical function, without degradation, under the hazards and loads in its design basis; measured as margin. Contrast *Resilient*. Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Robust and Diverse",
     "expansion": "",
-    "definition": "The nuclear-safety design principle, applied across all critical infrastructure sectors, that each critical function be protected by means strong enough to withstand its design basis and different and independent enough that no single cause defeats them all. The foundation resilience builds on. Held once for the whole corpus in the [Design Basis for AI Governance glossary](https://scubanuke.github.io/ai-governance-course/#/resources/glossary), which carries the full definition."
+    "definition": "Defined once for every Eclectic Technologies site in the [Foundational Definitions glossary](https://scubanuke.github.io/foundational-definitions/#/glossary)."
   },
   {
     "term": "Safeguards Information",
