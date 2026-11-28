@@ -24,3 +24,11 @@ This module establishes the vocabulary and the cast, and then asks the reader to
 The choice is not decorative. The Conditionality Check in Module 5 resolves differently for each family, because a residual that belongs to a drained pool is not a residual that belongs to an air-cooled reservoir. A reader who skips this choice will find the consequence modules harder than they need to be.
 
 **[Open Issues](open-issues.md)** — what this module's material leaves unresolved.
+
+## For a general reader
+
+The Lessons in the [Design Basis for AI Governance course](https://scubanuke.github.io/ai-governance-course/) include a set that teaches from this site: [Set Three: What It Takes to License It](https://scubanuke.github.io/ai-governance-course/#/lessons/set-3-what-it-takes-to-license-it/README.md). Its eight lessons are introductions written for a general reader, and each one names the unit of this site it draws on. The first, *A License Is a Finding*, introduces this module's first unit. Where a lesson and this site differ, this site governs.
+
+## Changes
+
+28 November 2026. Added *For a general reader*, pointing to Set Three of the Lessons in the AI Governance course.

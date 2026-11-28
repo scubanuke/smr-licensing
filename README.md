@@ -8,6 +8,8 @@ Eclectic Technologies · T. Roxey · CC BY 4.0
 
 That is the concept identifier and it always resolves to the newest version, which is what you want for a site that is expected to change. To cite the text as it stood at a fixed moment, use the version identifier printed on that edition's cover — [10.5281/zenodo.22753014](https://doi.org/10.5281/zenodo.22753014) for version 1.2.
 
+**Read it through a lens.** The same body of work can also be read through the [six-lens SMR portal](https://scubanuke.github.io/dba-ma-smr-portal/), which frames it for the decision in front of a particular reader rather than as a course. Its six lenses are the regulator, industry, the engineer, the environmentalist, the community, and national security. Start there if you came with one question from one of those seats; start here if you want the whole licensing framework and the issues it leaves open.
+
 ---
 
 There are two ways to learn how a small modular reactor gets licensed in the United States. You can read the framework — the parts of Title 10 that apply, the pathways an applicant can choose, the machinery the staff uses to review what arrives. Or you can read the arguments that are still unsettled, because those are where the framework is actually being built right now.
