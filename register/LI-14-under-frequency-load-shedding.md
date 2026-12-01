@@ -14,6 +14,8 @@ The electrical grid runs at a fixed frequency, and when demand outruns generatio
 
 **State of play** — *As of September 2026.* Open and not yet worked. Named in the facility-class instrument's open-items list; the anticipated position paper has not been drafted. It is the least developed entry here and is listed so that it is not quietly lost.
 
+*December 2026.* The event that would set this obligation in practice is the simultaneous campus trip described in [LI-15](LI-15-simultaneous-multi-module-trip.md): many modules leaving together is a single loss of generation, to be measured against the grid's largest planned contingency and its staged load shedding. The anticipated position paper has still not been written; the grid-side analysis, with the customer-initiated load reduction analogy credited to Michael Cohen, is being carried in the multi-module campus paper noted under LI-15.
+
 ## Reader's stake
 
 *For the practitioner* — This is a small item that becomes a large one late, because grid interconnection studies and the safety analysis have to agree, and they are usually produced by different teams on different schedules. Settling the campus ride-through posture early is cheap; discovering a conflict during interconnection review is not.

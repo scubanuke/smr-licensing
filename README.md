@@ -1,6 +1,6 @@
 # Licensing the Small Modular Reactor
 
-**A course and an issue register.** Version 1.2.
+**A course and an issue register.** Version 1.3.
 
 Eclectic Technologies · T. Roxey · CC BY 4.0
 
@@ -39,5 +39,7 @@ The instruments this site draws on — the SMR facility-class design basis, its 
 The [AI Governance course](https://scubanuke.github.io/ai-governance-course/) teaches the design-basis method itself, sector-agnostically. This site is that method landed on one facility class and one regulator. The [six-lens SMR portal](https://scubanuke.github.io/dba-ma-smr-portal/) takes the same underlying material and frames it by whose interest you are reading through; where that site asks *who are you*, this one asks *what is still open*. They are meant to be used together. They are not yet cross-linked: this site is standing alone while it is under review, and the shared navigation that connects the Eclectic Technologies sites is deliberately held out until it is ready.
 
 ---
+
+*Version 1.3, 1 December 2026. Register entries LI-15 and LI-14 gain a dated December 2026 state of play recording the grid side of the simultaneous campus trip, and LI-15 gains an acknowledgment crediting Michael Cohen with the customer-initiated load reduction analogy and the co-located case.*
 
 *Version 1.2, 14 September 2026. Every component the site declares now exists: seven modules written through, sixteen register entries, and the reference layer. Five Course Notes are written, none now blocked on obtaining a source. This version adds the two cyber-security Notes and corrects what the site previously said about critical-digital-asset scoping: inclusion by connectivity pathway is conditional and dischargeable rather than transitive, and the campus gap is a designation without gradation rather than a configuration the method fails to reach. LI-02 and LI-03 are restated accordingly. It is also the first version deposited to Zenodo, so the site now has a durable identifier that survives any change of address. Register entries carry dated state-of-play fields that are expected to be revised; those changes carry minor version bumps.*

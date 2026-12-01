@@ -1,6 +1,6 @@
 # Course Map — Licensing the Small Modular Reactor
 
-**Version 1.2.** This is the syllabus for the complete site; the folders mirror it.
+**Version 1.3.** This is the syllabus for the complete site; the folders mirror it.
 
 Citable at [10.5281/zenodo.22753013](https://doi.org/10.5281/zenodo.22753013), which always resolves to the newest version. A complete edition is deposited there as a single document for readers who would rather print the whole thing than work through it on screen.
 
